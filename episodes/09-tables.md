@@ -128,8 +128,11 @@ preamble:
 
 `booktabs` provides three commands for creating horizontal lines in your table:
 
+
 - `\toprule`: creates a line at the top of the table
+
 - `\midrule`: creates a line in the middle of the table
+
 - `\bottomrule`: creates a line at the bottom of the table
 
 Horizontal lines make tables easier to read and understand, and they can be used to separate the
