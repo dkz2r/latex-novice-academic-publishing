@@ -60,7 +60,14 @@ You can also use more transparent shades of these predefined colors. For example
 
 In addition, any two standard colors can be mixed. To do this, first specify the first color, then the percentage of the first color, and finally the second color. For example, `red!60!blue` would specify that the mixture consists of 60% red and the remaining 40% blue.
 
-Moreover, colors can also be completely customized. See XXX for more information. 
+Moreover, colors can also be completely customized. See XXX for more information.
+
+![](fig/15a-graphics-with-tikz/thinkness_overview.pdf){alt='Test1'}
+
+
+
+
+
 :::
 
 ::: callout
