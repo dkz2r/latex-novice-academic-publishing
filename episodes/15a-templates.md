@@ -1,110 +1,71 @@
 ---
-title: 'Journal Templates'
+title: 'Graphics with TikZ'
 teaching: 10
-exercises: 2
+exercises: 3
 ---
 
 :::::::::::::::::::::::::::::::::::::: questions
 
-- How do I adapt my LaTeX document to a specific journal's required format?
+- How to generate user-defined graphics in LaTeX?
+- What are the advantages and disadvantages of graphic package `TikZ`?
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
 ::::::::::::::::::::::::::::::::::::: objectives
 
-- Get a journal-specific LaTeX class file (using Biometrika as an example).
-- Identify the special commands a journal template provides.
-- Migrate content into the template.
+- Understand the logic behind `TikZ`
+- Learn how to generate user-defined graphs such as flowcharts in LaTeX
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
 ## Introduction
 
-In many scientific fields, LaTeX is the default system for writing and submitting papers to journals. Journals commonly develop their own template to ensure a consistent style across all submitted articles. Templates can look a little overwhelming at first, since the folder usually contains several files. Typically the folder contains a PDF, which serves as an authors guide. A quick read of this PDF goes a long way toward understanding how the template expects your document to be structured.
+`TikZ` is a graphics package for LaTeX that allows users to create custom graphics. However, `TikZ` is not a traditional drawing program. Instead, `TikZ` uses code to generate graphics.
 
+To use `TikZ`, load the corresponding package. To do this, insert `\usepackage{tikz}` into the preamble of the document.
 
-In this chapter, we will use the Biometrika template as a running example. We will see what is inside a typical template, how it changes commands you already know, and how to migrate a document you have written into that template.
+## Key Concepts
 
-## Workflow
+To generate a TikZ graphic in your document, you must initially open a `tikzpicture` environment:
 
-In general, it is advisable to start by exploring the downloaded template folder
-and reading the journal's author guide.
-Many journals include a PDF inside the folder that is typeset using the template itself.
-This guide explains the technical requirements, formatting rules, and which packages are allowed or not allowed.
-
-
-Never edit the template's core files (`*.cls`, `*.sty`, `*.bst`).
-These are maintained by the publisher, and manual changes will likely break compatibility or be overwritten during production.
-
-
-
-### Structure of Templates
-
-An example structure of a journal template inside a folder could look like this:
-
-```
-journal_template/
-├── graphics
-│   ├── example.png
-│   ├── example1.eps
-├── main.tex
-├── journal.cls
-├── style_file.sty
-├── style_file1.sty
-├── bib_style_file.bst
-├── references.bib
-├── other files...
+```latex
+\begin{tikzpicture}
+\end{tikzpicture}
 ```
 
-- `main.tex`: is the main document where you paste your content.
-- `*.cls`: The journal's document class. It defines the layout, fonts, margins, sectioning commands, and journal-specific environments.
-- `*.sty`: Additional style packages that extend the class with additional formatting rules, math styles, or author metadata handling.
-- `*.bib`: Your bibliography database. Paste your references here using BibTeX or BibLaTeX format.
-- `*.bst`: Controls how citations and the reference list are formatted.
+TikZ objects are created on an invisible coordinate system. Each command follows the following pattern:
+
+```latex
+\Objectstructure[properties] Coordinates and object specification;
+```
+
+The object structure specifies what should be displayed in the graphic. 
+
+- `\draw`: just the borders of an object 
+- `\fill`: just the filling of an object
+- `\filldraw`: both the borders and the filling of an object
+- `\node`: displaying a text or a label
 
 
 
-::::::::::::::::::::::::::::::::::::: challenge
+The properties in square brackets specify color, line thickness, style, etc. 
 
-## Challenge 1: Migrate your Paper to the Biometrika Template
+::: callout
 
-We provide a basic paper which you can [download](/files/paper.zip) and then use for migrating it into the [Biometrika](/files/Biometrika.zip) template.
+There are eight predefined colors in `TikZ`: 
 
-::: hint
+![](fig/15a-graphics-with-tikz/convert_to_jpeg.jpg){alt='Test'}
 
-The Biometrika template uses `BibTeX` instead of `Biber` for the references. You have to change your editor settings (e.g. `Options --> Configure TeXstudio --> Build --> Default Bibliography Tool`) and must use the `BibTeX` citation commands (`\citet{}`, `\citep{}`).
+You can also use more transparent shades of these predefined colors. For example, `green!40` means that the color should be 40% lighter than “pure” green.
 
+In addition, any two standard colors can be mixed. To do this, first specify the first color, then the percentage of the first color, and finally the second color. For example, `red!60!blue` would specify that the mixture consists of 60% red and the remaining 40% blue.
+
+Moreover, colors can also be completely customized. See XXX for more information. 
 :::
 
-::: hint
+::: callout
 
-You have to remove the comment in front of the `graphics` package to use it. Also make sure that you place your pictures inside the `art` folder.
+There are six predefined lines in `TikZ`:
 
+[Platzhalter für Bild zu Liniendicken]
 :::
-
-:::::::::::::::::::::::: solution
-
-The final main `.tex` file can be downloaded [here](/files/biometrika_paper.tex). Please ensure that you place the file in the template folder so that the links to the associated files work correctly.
-
-:::::::::::::::::::::::::::::::::
-
-## Challenge 2: what does the class option `lineno` do?
-
-
-:::::::::::::::::::::::: solution
-
-The `lineno` class option enables line numbering in the document.
-Line numbers are useful during the submission and peer-review process because reviewers can refer to specific lines.
-
-For the camera-ready (final) version of the manuscript, the `lineno` option is typically disabled so that line numbers do not appear in the published document.
-
-:::::::::::::::::::::::::::::::::
-::::::::::::::::::::::::::::::::::::::::::::::::
-
-
-::::::::::::::::::::::::::::::::::::: keypoints
-
-- Understanding and working with templates.
-
-::::::::::::::::::::::::::::::::::::::::::::::::
-
