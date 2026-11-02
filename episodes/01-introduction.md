@@ -237,7 +237,10 @@ We'll take a closer look at the log file in a later episode.
 
 ::::::::::::::::::::::::::::::::::::: challenge
 
-## Challenge 1: NEED A NEW CHALLENGE
+## Challenge 1: Creating a Simple Graphic using TikZ
+
+Try recreating the following graphic in TikZ: 
+
 
 :::::::::::::::::::::::: solution
 
