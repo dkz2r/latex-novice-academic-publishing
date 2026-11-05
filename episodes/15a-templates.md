@@ -46,8 +46,6 @@ The object structure specifies what should be displayed in the graphic:
 |`\draw`| display only the borders of an object|
 |`\fill`| display only the filling of an object|
 |`\filldraw`| display both the borders and the filling of an object |
-|`\node`| display a text or a lable |
-
 
 The properties in square brackets specify color, line thickness, style, etc. 
 
@@ -99,43 +97,34 @@ We draw two lines with standard color and standard thickness in our invisible co
 
 ## Challenge 1: A Simple Graphic using TikZ
 
-Now that the basic structure of `TikZ` has been outlined, the following simple example demonstrates how to apply it. The goal is to generate the following graphic using `TikZ`. 
+The goal is to generate the following graphic using `TikZ`. 
 
-::: hint
+![](fig/15a-graphics-with-tikz/house_plot.svg){alt="Challenge 1"}
 
-Hint2
-
-:::
-
-::: hint
-
-Hint1
-
-:::
 
 :::::::::::::::::::::::: solution
 
 ```latex
 \begin{tikzpicture}
 
- % Hauswand
+ % Drawing a blue square for the front of the house
 \filldraw[draw=black, fill=blue!50, thick] (0,0) rectangle (4,3);
 
-% Dach
+% Draw a red triangle on top of it to depict the roof
 \filldraw[draw=black, fill=red!60!black, thick] (0,3) -- (2,5) -- (4,3) -- cycle;
 
-% Tür
+% Draw a square for the door
 \filldraw[draw=black, fill=brown!50!white] (0.5,0) rectangle (1.5,1.8);
 
-% Türknauf
+% Draw a dot for the doorknob
 \filldraw[black] (1.3,0.9) circle (0.08);
 
-% Fenster rechts
+% Draw a yellow square for the window
 \filldraw[draw=black, fill=yellow!30] (2.8,1.5) rectangle (3.7,2.5);
 
-% Fenster Querstreben
-\draw[black, thick] (3.25,1.5) -- (3.25,2.5); % vertikal
-\draw[black, thick] (2.8,2.0) -- (3.7,2.0);   % horizontal
+% Draw a vertical line and a horizontal line for the crossbars of the window
+\draw[black, thick] (3.25,1.5) -- (3.25,2.5); 
+\draw[black, thick] (2.8,2.0) -- (3.7,2.0);   
 
 \end{tikzpicture}
 ```
@@ -143,5 +132,18 @@ Hint1
 :::::::::::::::::::::::::::::::::
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
+
+## Add Labels to Graphics
+
+Graphics in `TikZ` can be expanded with labels and captions. 
+In order to do this, use the `\node` command when defining a label individually as a separate argument, and use the `node` argument within the object specification of a graphical object when that label is specified directly along with a graphical object. 
+
+Similar to graphical objects, the point in the invisible coordinate system must also be specified for labels and text. By default, the label is then positioned exactly at this point in the coordinate system. In addition, you can use the arguments `above`, `below`, `left`, `right`, `above right`, `below left`, etc., to specify if the label should be located in the immediate surroundings of a specified point in the coordinate system, but not directly at this point. 
+
+In addition, there are other advanced options for specifying label positions, such as `anchor=center`, which centers the text; `rotate=45`, which rotates the label by 45%; or `sloped`, which causes a label to follow a line. For an overview of these advanced specifications, see XXXXX. 
+
+The following are two examples of how labels can be created using a separate call or as an argument within another call: 
+
+
 
 

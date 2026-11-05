@@ -1,0 +1,22 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="body_1" width="231" height="269">
+
+<defs>
+    <clipPath  id="1">
+
+    <path id=""  clip-rule="evenodd" transform="matrix(1 0 0 1 0 0)"  d="M0 202L0 -0.3049927L0 -0.3049927L173.959 -0.3049927L173.959 -0.3049927L173.959 202L173.959 202L0 202z" />    </clipPath>
+</defs>
+
+<g transform="matrix(1.3333 0 0 1.3333 0 0)">
+	<g clip-path="url(#1)" >
+    <path id=""  transform="matrix(1 0 0 -1 0 202)"  d="M30.286 30.286L30.286 115.3264L30.286 115.3264L143.6732 115.3264L143.6732 115.3264L143.6732 30.286z" stroke="#000000" stroke-width="0.79701" stroke-linejoin="miter" fill="#8080FF" fill-rule="nonzero" />
+    <path id=""  transform="matrix(1 0 0 -1 0 202)"  d="M30.286 115.3264L86.97961 172.02L86.97961 172.02L143.6732 115.3264z" stroke="#000000" stroke-width="0.79701" stroke-linejoin="miter" fill="#990000" fill-rule="nonzero" />
+    <path id=""  transform="matrix(1 0 0 -1 0 202)"  d="M44.45939 30.286L44.45939 81.31032L44.45939 81.31032L72.8062 81.31032L72.8062 81.31032L72.8062 30.286z" stroke="#000000" stroke-width="0.3985" stroke-linejoin="miter" fill="#DFBF9F" fill-rule="nonzero" />
+    <path id=""  transform="matrix(1 0 0 -1 0 202)"  d="M69.40471 55.79793C 69.40471 57.05042 68.3894 58.06572 67.13692 58.06572C 65.88445 58.06572 64.86915 57.05042 64.86915 55.79793C 64.86915 54.54546 65.88445 53.53016 67.13692 53.53016C 68.3894 53.53016 69.40471 54.54546 69.40471 55.79793z" stroke="#000000" stroke-width="0.3985" stroke-linejoin="miter" fill="#000000" fill-rule="nonzero" />
+    <path id=""  transform="matrix(1 0 0 -1 0 202)"  d="M109.6571 72.8062L109.6571 101.153L109.6571 101.153L135.1691 101.153L135.1691 101.153L135.1691 72.8062z" stroke="#000000" stroke-width="0.3985" stroke-linejoin="miter" fill="#FFFBC2" fill-rule="nonzero" />
+    <path id=""  transform="matrix(1 0 0 -1 0 202)"  d="M122.4131 72.8062L122.4131 101.153" stroke="#000000" stroke-width="0.79701" stroke-linejoin="miter" fill="none" />
+    <path id=""  transform="matrix(1 0 0 -1 0 202)"  d="M109.6571 86.97961L135.1691 86.97961" stroke="#000000" stroke-width="0.79701" stroke-linejoin="miter" fill="none" />
+	</g>
+</g>
+</svg>
