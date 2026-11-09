@@ -52,20 +52,9 @@ The object structure specifies what should be displayed in the graphic:
 |`\fill`| display only the filling of an object|
 |`\filldraw`| display both the borders and the filling of an object |
 
-The properties in square brackets specify color, line thickness, style, etc. 
-
-There are eight predefined colors in `TikZ`: 
-
-![](fig/15a-graphics-with-tikz/color_overview_larger.svg){alt='Color availability in TikZ'}
-
-You can also use more transparent shades of these predefined colors. For example, `green!40` means that the color should be 40% lighter than “pure” green. In addition, any two standard colors can be mixed. To do this, first specify the first color, then the percentage of the first color, and finally the second color. For example, `red!60!blue` would specify that the mixture consists of 60% red and the remaining 40% blue. Moreover, colors can also be completely customized. See XXXX for more information.
-
-Just as `TikZ` provides predefined colors, it also offers predefined thicknesses for objects such as lines or curves: 
-
-![](fig/15a-graphics-with-tikz/thinkness_overview_larger.svg){alt="Thinkness availabilty"}
+The properties in square brackets specify color, line thickness, style, etc. Predefined options in `TikZ` are introduced in the next section. 
 
 Finally, objects can be defined using coordinates and specifications. Below is an overview of frequently used objects and how to specify them: 
-
 
 | Object | Syntax/Command | Explanation |
 |--|--------|-------|
@@ -77,27 +66,71 @@ Finally, objects can be defined using coordinates and specifications. Below is a
 | Triangle | `\draw (x1,y1) -- (x2,y2) -- (x3,y3) -- cycle;` | Three points are connected by lines. \\ The `-- cycle` option specifies that the lines should loop back to the starting point. `-- cycle` can also be used to close other objects, such as polygons, which can be created using a similar pattern to triangles but are not listed in this table. |
 | Circle | `\draw (x,y) circle (radius);` | A circle with a specified radius is created at point (x, y). |
 
-
-
 Now that the basic structure of `TikZ` has been outlined, the following simple example demonstrates how to apply it. The goal is to generate the following graphic using `TikZ`. 
 
-![](fig/15a-graphics-with-tikz/simple_instruction.svg){alt="Simple instruction"}
+![](fig/15a-graphics-with-tikz/simple_example_neu.svg.svg){alt="Simple Example"}
 
 ```latex
 \begin{tikzpicture}
-    \draw (0,0) -- (2,2);
-	  \draw (2,0) -- (0,2);
-	  \filldraw[red!50](1,1) circle (2pt);
+	\draw (0,0) -- (2,2);
+	\draw (2,0) -- (0,2);
+	\filldraw (1,1) circle (2pt);
 \end{tikzpicture}
 ```
 
-We draw two lines with standard color and standard thickness in our invisible coordinate system. Exactly at the intersection of the two lines, which we must determine ourselves based on the lines’ specifications, we mark a point that has 50% of the color intensity of the predefined shade of red. 
+In the invisible coordinate system, we draw a line from the point (0,0) to the point (2,2) and a second line from the point (2,0) to the point (0,2). At the intersection of these two lines, at the point (1,1), we mark a point. 
 
 ::::::::::::::::::::::::::::::::::::: challenge
 
-## Challenge 1: A Simple Graphic using TikZ
+## Challenge 1: Error and a simple graphic in TikZ
 
-The goal is to generate the following graphic using `TikZ`. 
+Once the basic syntax is familiar to you, take a look at the following code. What's wrong here? Correct the code to generate the following graph.
+
+```latex
+\begin{tikzpicture}
+  \draw (0,0) -- (5,0)
+  \draw (0,0) .. controls (2.5,4) .. (5,0)
+  \draw (2.5, 5) circle (2cm)
+  \draw (2.5, 0) -- (2.5,7)
+\end{tikzpicture}
+```
+![](fig/15a-graphics-with-tikz/challenge1_neu.svg){alt="Graphics Challenge 1"}
+
+:::::::::::::::::::::::: solution
+
+The code shown above is missing semicolons at the end of each argument, which causes LaTeX to generate an error. 
+
+The corrected version of the code is: 
+
+```latex
+\begin{tikzpicture}
+  \draw (0,0) -- (5,0);
+  \draw (0,0) .. controls (2.5,4) .. (5,0);
+  \draw (2.5, 5) circle (2cm);
+  \draw (2.5, 0) -- (2.5,7);
+\end{tikzpicture}
+```
+
+:::::::::::::::::::::::::::::::::
+::::::::::::::::::::::::::::::::::::::::::::::::
+
+## Predefined Colors and Thicknesses
+
+There are eight predefined colors in `TikZ`: 
+
+![](fig/15a-graphics-with-tikz/color_overview_larger.svg){alt='Color availability in TikZ'}
+
+You can also use more transparent shades of these predefined colors. For example, `green!40` means that the color should be 40% lighter than “pure” green. In addition, any two standard colors can be mixed. To do this, first specify the first color, then the percentage of the first color, and finally the second color. For example, `red!60!blue` would specify that the mixture consists of 60% red and the remaining 40% blue. Moreover, colors can also be completely customized. See XXXX for more information.
+
+Just as `TikZ` provides predefined colors, it also offers predefined thicknesses for objects such as lines or curves: 
+
+![](fig/15a-graphics-with-tikz/thinkness_overview_larger.svg){alt="Thinkness availabilty"}
+
+::::::::::::::::::::::::::::::::::::: challenge
+
+## Challenge 2: A Colorful Graphic in TikZ
+
+Create the following colorful picture. 
 
 ![](fig/15a-graphics-with-tikz/house_plot.svg){alt="Challenge 1"}
 
@@ -131,6 +164,8 @@ The goal is to generate the following graphic using `TikZ`.
 
 :::::::::::::::::::::::::::::::::
 
+
+
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
 ## Add Labels to Graphics
@@ -158,7 +193,7 @@ The following illustrates that, regardless of whether you define the text as a s
 	\filldraw[magenta] (0,0) circle(0.25cm) node[above=1cm, anchor=center, black]{This is a magenta colored-dot};
 \end{tikzpicture}
 ```
-## Defining Styles
+## Defining Reusable Styles
 
 If certain characteristics of objects are to be used frequently, there is no need to define them individually each time. Instead, frequently used characteristics can be  defined in so-called “styles,” which can subsequently be accessed directly by their respective names.
 
@@ -206,7 +241,7 @@ In the code, you can see that called styles can also be given a name. Although t
 
 ::::::::::::::::::::::::::::::::::::: challenge
 
-## Challenge 2: Reproduce a simple Flowchart
+## Challenge 3: Reproduce a simple Flowchart
 
 Try to reproduce the following flowchart in `TikZ`. 
 
