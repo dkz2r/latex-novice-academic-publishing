@@ -68,7 +68,7 @@ Finally, objects can be defined using coordinates and specifications. Below is a
 
 Now that the basic structure of `TikZ` has been outlined, the following simple example demonstrates how to apply it. The goal is to generate the following graphic using `TikZ`. 
 
-![](fig/15a-graphics-with-tikz/simple_example_neu.svg.svg){alt="Simple Example"}
+![](fig/15a-graphics-with-tikz/simple_example_neu.svg){alt="Simple Example"}
 
 ```latex
 \begin{tikzpicture}
