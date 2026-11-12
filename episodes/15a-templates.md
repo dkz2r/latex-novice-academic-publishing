@@ -20,18 +20,18 @@ exercises: 3
 
 ## Introduction
 
-`TikZ` is a graphics package for LaTeX that allows users to create custom graphics. However, `TikZ` is not a traditional drawing program. Instead, `TikZ` uses code to generate graphics.
+`TikZ` is a graphics package for LaTeX that enables users to create custom graphics. However, it is not a traditional drawing program. Instead, it uses code to generate graphics.
 
-To use `TikZ`, load the corresponding package. To do this, insert `\usepackage{tikz}` into the preamble of the document.
+In order to use `TikZ`, the corresponding package must be loaded. This can be done by inserting the command `\usepackage{tikz}` into the preamble of your document.
 
-To generate a `TikZ` graphic in your document, you must initially open a `tikzpicture` environment:
+After that, open a `tikzpicture` environment to generate a `TikZ` graphic in your document.
 
 ```latex
 \begin{tikzpicture}
 \end{tikzpicture}
 ```
 
-TikZ objects are created on an invisible coordinate system. Note that in this invisible coordinate system, one point corresponds to 1 cm in the default settings. 
+`TikZ` objects are created on an invisible coordinate system. In this system, one point corresponds to one centimeter in the default settings. 
 
 Each command follows the following pattern:
 
@@ -40,35 +40,35 @@ Each command follows the following pattern:
 ```
 ::: caution
 
-It is important to place a semicolon `;` at the end of each `TikZ` command. This tells `TikZ` that the command is complete. You can then move on to the next command, or, if this was the last command, the figure will be rendered. Omitting the semicolon will cause a LaTeX error.
+It is important to end each `TikZ` command with a semicolon. This tells `TikZ` that the command is finished. Then, you can move on to the next command. If this is the last command, the figure will be rendered. Omitting the semicolon will cause a LaTeX error.
 
 :::
 
-The object structure specifies what should be displayed in the graphic: 
+The object structure specifies what should be displayed in the graphic:
 
 | Command | Generated Object Structure | 
 |---------|----------------------------|
-|`\draw`| display only the borders of an object|
-|`\fill`| display only the filling of an object|
-|`\filldraw`| display both the borders and the filling of an object |
+|`\draw`| Only display the borders of an object.|
+|`\fill`| Only display the filling of an object.|
+|`\filldraw`| Display both the borders and the filling of an object.|
 
-The properties in square brackets specify color, line thickness, style, etc. Predefined options in `TikZ` are introduced in the next section. 
+The properties in square brackets specify aspects like color, line thickness, and style. The next section introduces some predefined options in `TikZ`. his section, however, should only briefly introduce the main concept behind graphics in `TikZ`.
 
-Finally, objects can be defined using coordinates and specifications. Below is an overview of frequently used objects and how to specify them: 
+As previously mentioned, objects can be defined using coordinates and specifications. The following is an overview of frequently used objects and how to specify them.  
 
 | Object | Syntax/Command | Explanation |
 |--|--------|-------|
-| Line | `\draw (x1,y1) -- (x2,y2);` | The points (x1, y1) and (x2, y2) in the invisible coordinate system are connected by a line represented by `--`. |
-| Curve | `	\draw (x1,y1) .. controls (cx,cy) .. (x2,y2);` | The points (x1, y1) and (x2, y2) in the invisible coordinate system get linked. The curve or line connecting the points must pass through all specified control points. In the sample code, the curve must therefore pass through control point (cx, cy).  |
-| Arrow | `	\draw[->] (x1,y1) -- (x2,y2);` | The points (x1, y1) and (x2, y2) are connected by an arrow pointing to the right. As can be seen from the code, only one property of a line is specified for this straight arrow.  |
-| Dot | `	\filldraw (x,y) circle (radius);` | Create a point at (x, y) with the specified radius. |
-| Ellipse | `\draw (x,y) ellipse (a and b);` | An ellipse is created at the point (x, y) with a horizontal radius of a and a vertical radius of b.  |
-| Triangle | `\draw (x1,y1) -- (x2,y2) -- (x3,y3) -- cycle;` | Three points are connected by lines. \\ The `-- cycle` option specifies that the lines should loop back to the starting point. `-- cycle` can also be used to close other objects, such as polygons, which can be created using a similar pattern to triangles but are not listed in this table. |
-| Circle | `\draw (x,y) circle (radius);` | A circle with a specified radius is created at point (x, y). |
+| Line | `\draw (x1,y1) -- (x2,y2);` | The points `(x1, y1)` and `(x2, y2)` in the invisible coordinate system get connected by a line represented by `--`.|
+| Curve | `	\draw (x1,y1) .. controls (cx,cy) .. (x2,y2);` | The points `(x1, y1)` and `(x2, y2)` in the invisible coordinate system get linked. The curve or line connecting the points must pass through all specified control points. In the example code, the curve must therefore pass through control point `(cx, cy)`.|
+| Arrow | `	\draw[->] (x1,y1) -- (x2,y2);` | The points `(x1, y1)` and `(x2, y2)` get connected by an arrow pointing to the right. It can be seen from the code that only one line is specified for this straight arrow.|
+| Dot | `	\filldraw (x,y) circle (radius);` | Create a point at `(x, y)` with the specified radius. |
+| Ellipse | `\draw (x,y) ellipse (a and b);` | An ellipse is created at the point `(x, y)` with a horizontal radius of a and a vertical radius of `b`.|
+| Triangle | `\draw (x1,y1) -- (x2,y2) -- (x3,y3) -- cycle;` | Three points get connected by lines. \\ The `-- cycle` option specifies that the lines should loop back to the starting point. `-- cycle` can also be used to close other objects, such as polygons, which can be created using a similar pattern to triangles but are not listed in this table.|
+| Circle | `\draw (x,y) circle (radius);` | A circle with a specified radius is created at point `(x, y)`. |
 
-Now that the basic structure of `TikZ` has been outlined, the following simple example demonstrates how to apply it. The goal is to generate the following graphic using `TikZ`. 
+Once the basic structure of `TikZ` has been outlined, the following simple example will illustrate how to create a graphic:
 
-![](fig/15a-graphics-with-tikz/simple_example_neu.svg){alt="Simple Example"}
+![](fig/15a-graphics-with-tikz/introductory_example.svg){alt="Introductory Example" width="50%" style="background-color:white; padding:0em; border:1px solid #ddd; border-radius:4px;"}
 
 ```latex
 \begin{tikzpicture}
@@ -78,13 +78,13 @@ Now that the basic structure of `TikZ` has been outlined, the following simple e
 \end{tikzpicture}
 ```
 
-In the invisible coordinate system, we draw a line from the point (0,0) to the point (2,2) and a second line from the point (2,0) to the point (0,2). At the intersection of these two lines, at the point (1,1), we mark a point. 
+As you can see in the graphic above, we draw two lines in the invisible coordinate system: one from `(0,0)` to `(2,2)`, and the other from `(2,0)` to `(0,2)`. We mark a point at the intersection of these two lines, which appears as the point `(1,1)`  
 
 ::::::::::::::::::::::::::::::::::::: challenge
 
-## Challenge 1: Error and a simple graphic in TikZ
+## Challenge 1: Find the Error and Correct It
 
-Once the basic syntax is familiar to you, take a look at the following code. What's wrong here? Correct the code to generate the following graph.
+What's wrong here? Correct the code to generate the following graph.
 
 ```latex
 \begin{tikzpicture}
@@ -94,13 +94,11 @@ Once the basic syntax is familiar to you, take a look at the following code. Wha
   \draw (2.5, 0) -- (2.5,7)
 \end{tikzpicture}
 ```
-![](fig/15a-graphics-with-tikz/challenge1_neu.svg){alt="Graphics Challenge 1"}
+![](fig/15a-graphics-with-tikz/correct_the_error.svg){alt="Challenge 1: Correct the Error" style="background-color:white; padding:0em; border:1px solid #ddd; border-radius:4px;"}
 
 :::::::::::::::::::::::: solution
 
-The code shown above is missing semicolons at the end of each argument, which causes LaTeX to generate an error. 
-
-The corrected version of the code is: 
+The code above is missing semicolons at the end of each argument. This causes LaTeX to generate an error. The corrected version of the code follows: 
 
 ```latex
 \begin{tikzpicture}
@@ -116,11 +114,34 @@ The corrected version of the code is:
 
 ## Predefined Colors and Thicknesses
 
-There are eight predefined colors in `TikZ`: 
+`TikZ` provides predefined properties for colors and line widths, as already mentioned in the previous section.
 
-![](fig/15a-graphics-with-tikz/color_overview_larger.svg){alt='Color availability in TikZ'}
+![](fig/15a-graphics-with-tikz/available_colors_tikz.svg){alt='Colors available in TikZ.'}
 
-You can also use more transparent shades of these predefined colors. For example, `green!40` means that the color should be 40% lighter than “pure” green. In addition, any two standard colors can be mixed. To do this, first specify the first color, then the percentage of the first color, and finally the second color. For example, `red!60!blue` would specify that the mixture consists of 60% red and the remaining 40% blue. Moreover, colors can also be completely customized. See XXXX for more information.
+`TikZ` also provides the option to use more transparent shades of predefined colors. For example, `green!40` means the color should be 40% lighter than "pure" green. Additionally, you can mix any two standard colors. To do so, first specify the first color, then the percentage of that color, and finally the second color. For instance, `red!60!blue` would indicate a mixture consisting of 60% red and 40% blue. 
+
+::: callout
+
+In addition to the predefined colors in `TikZ`, you can also define customized colors using RGB and HEX. When you load the `TikZ` package, the `xcolor` package is automatically loaded as well. With the `xcolor` package, you can use the command `\definecolor()` to create your own colors using RGB or HEX. Defining these in the preamble allows you to use the colors throughout the entire document. However, if you define them within a `tikzpicture` environment, they only apply locally.
+
+```latex
+\begin{tikzpicture} 
+	% This example RGB definition produces a dark green color
+	\definecolor{myRGBgreen}{RGB}{45, 80, 6} 
+	
+	% This example HEX definition produces a light yellow color
+	\definecolor{myHEXyellow}{HTML}{FFF5B0}
+	
+	% Draw two dots using the costumized colors
+	\filldraw[myRGBgreen] (0,0) circle(0.25cm);
+	\filldraw[myHEXyellow] (1,0) circle(0.25cm);
+\end{tikzpicture}
+```
+
+![](fig/15a-graphics-with-tikz/rgb_hex_colored_dots.svg){alt='Using Costumized Colors in TikZ.' width="50%" style="background-color:white; padding:0em; border:1px solid #ddd; border-radius:4px;"}
+
+:::
+
 
 Just as `TikZ` provides predefined colors, it also offers predefined thicknesses for objects such as lines or curves: 
 

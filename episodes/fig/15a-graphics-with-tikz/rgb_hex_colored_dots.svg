@@ -1,0 +1,17 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="body_1" width="136" height="99">
+
+<defs>
+    <clipPath  id="1">
+
+    <path id=""  clip-rule="evenodd" transform="matrix(1 0 0 1 0 0)"  d="M0 74L0 -0.3479996L0 -0.3479996L102.694 -0.3479996L102.694 -0.3479996L102.694 74L102.694 74L0 74z" />    </clipPath>
+</defs>
+
+<g transform="matrix(1.3333 0 0 1.3333 0 0)">
+	<g clip-path="url(#1)" >
+    <path id=""  transform="matrix(1 0 0 -1 0 74)"  d="M44.26069 37.174C 44.26069 41.08791 41.08791 44.26069 37.174 44.26069C 33.26009 44.26069 30.08731 41.08791 30.08731 37.174C 30.08731 33.26009 33.26009 30.08731 37.174 30.08731C 41.08791 30.08731 44.26069 33.26009 44.26069 37.174z" stroke="#2D5006" stroke-width="0.3985" stroke-linejoin="miter" fill="#2D5006" fill-rule="nonzero" />
+    <path id=""  transform="matrix(1 0 0 -1 0 74)"  d="M72.60749 37.174C 72.60749 41.08791 69.43471 44.26069 65.5208 44.26069C 61.60689 44.26069 58.43412 41.08791 58.43412 37.174C 58.43412 33.26009 61.60689 30.08731 65.5208 30.08731C 69.43471 30.08731 72.60749 33.26009 72.60749 37.174z" stroke="#FFF5B0" stroke-width="0.3985" stroke-linejoin="miter" fill="#FFF5B0" fill-rule="nonzero" />
+	</g>
+</g>
+</svg>
