@@ -68,7 +68,7 @@ As previously mentioned, objects can be defined using coordinates and specificat
 
 Once the basic structure of `TikZ` has been outlined, the following simple example will illustrate how to create a graphic:
 
-![](fig/15a-graphics-with-tikz/introductory_example.svg){alt="Introductory Example" width="40%" style="background-color:white; padding:0em; border:1px solid #ddd; border-radius:4px;"}
+![](fig/15a-graphics-with-tikz/introductory_example.svg){alt="Introductory Example" width="40%" style="background-color:white; padding:0em; border:1px solid #ddd; border-radius:4px; filter: none !important;"}
 
 ```latex
 \begin{tikzpicture}
@@ -89,59 +89,13 @@ As you can see in the graphic above, we draw two lines in the invisible coordina
 
 ::::::::::::::::::::::::::::::::::::: challenge
 
-## Challenge 1: Find the Error and Correct It
-
-What's wrong here? Correct the code to generate the following graph.
-
-```latex
-\begin{tikzpicture}
-  
-% Drawing the horizontal baseline
-  \draw (0,0) -- (5,0)
-  
-% Drawing the chime above the baseline
-  \draw (0,0) .. controls (2.5,4) .. (5,0)
-  
-% Drawing the loop
-  \draw (2.5, 5) circle (2cm)
-  
-% Drawing the vertical line
-  \draw (2.5, 0) -- (2.5,7)
-  
-\end{tikzpicture}
-```
-![](fig/15a-graphics-with-tikz/correct_the_error.svg){alt="Challenge 1: Correct the Error" width="40%"  style="background-color:white; padding:0em; border:1px solid #ddd; border-radius:4px;"}
-
-:::::::::::::::::::::::: solution
-
-The code above is missing semicolons at the end of each argument. This causes LaTeX to generate an error. The corrected version of the code follows: 
-
-```latex
-\begin{tikzpicture}
-
-% Drawing the horizontal baseline
-  \draw (0,0) -- (5,0);
-  
-% Drawing the chime above the baseline
-  \draw (0,0) .. controls (2.5,4) .. (5,0);
-  
-% Drawing the loop
-  \draw (2.5, 5) circle (2cm);
-  
-% Drawing the vertical line
-  \draw (2.5, 0) -- (2.5,7);
-  
-\end{tikzpicture}
-```
-
-:::::::::::::::::::::::::::::::::
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
 ## Predefined Colors and Thicknesses
 
 `TikZ` provides predefined properties for colors and line widths, as already mentioned in the previous section.
 
-![](fig/15a-graphics-with-tikz/available_colors_tikz.svg){alt='Colors available in TikZ.'}
+![](fig/15a-graphics-with-tikz/available_colors_tikz.svg){alt='Colors available in TikZ.' style="background-color:white; padding:0em; border:1px solid #ddd; border-radius:4px; filter: none !important;"}
 
 `TikZ` also provides the option to use more transparent shades of predefined colors. For example, `green!40` means the color should be 40% lighter than "pure" green. Additionally, you can mix any two standard colors. To do so, first specify the first color, then the percentage of that color, and finally the second color. For instance, `red!60!blue` would indicate a mixture consisting of 60% red and 40% blue. 
 
@@ -163,7 +117,7 @@ Along with the predefined colors in `TikZ`, customized colors can be defined usi
 \end{tikzpicture}
 ```
 
-![](fig/15a-graphics-with-tikz/rgb_hex_colored_dots.svg){alt='Using Costumized Colors in TikZ.' width="50%" style="background-color:white; padding:0em; border:1px solid #ddd; border-radius:4px;"}
+![](fig/15a-graphics-with-tikz/rgb_hex_colored_dots.svg){alt='Using Costumized Colors in TikZ.' width="50%" style="background-color:white; padding:0em; border:1px solid #ddd; border-radius:4px; filter: none !important;"}
 
 For more information about the `xcolor` package and how to define custom colors, see: [Using colors in LaTeX](https://www.overleaf.com/learn/latex/Using_colors_in_LaTeX).
 
@@ -175,41 +129,6 @@ Similarly to how `TikZ` provides predefined colors, it also offers predefined th
 
 ::::::::::::::::::::::::::::::::::::: challenge
 
-## Challenge 2: A Colorful Graphic in TikZ
-
-Now that you've learned how to use colors and line thicknesses with `TikZ`, try to recreate the following colored graphic. Don't try to match every shade and line thickness exactly; instead, focus on capturing the basic idea.
-
-![](fig/15a-graphics-with-tikz/house_plot.svg){alt="Challenge 1" width="40%" style="background-color:white; padding:0em; border:1px solid #ddd; border-radius:4px;"}
-
-
-:::::::::::::::::::::::: solution
-
-```latex
-\begin{tikzpicture}
-
-% Drawing a blue square for the front of the house
-  \filldraw[draw=black, fill=blue!50, thick] (0,0) rectangle (4,3);
-
-% Draw a red triangle on top of it to depict the roof
-  \filldraw[draw=black, fill=red!60!black, thick] (0,3) -- (2,5) -- (4,3) -- cycle;
-
-% Draw a square for the door
-  \filldraw[draw=black, fill=brown!50!white] (0.5,0) rectangle (1.5,1.8);
-
-% Draw a dot for the doorknob
-  \filldraw[black] (1.3,0.9) circle (0.08);
-
-% Draw a yellow square for the window
-  \filldraw[draw=black, fill=yellow!30] (2.8,1.5) rectangle (3.7,2.5);
-
-% Draw a vertical line and a horizontal line for the crossbars of the window
-  \draw[black, thick] (3.25,1.5) -- (3.25,2.5); 
-  \draw[black, thick] (2.8,2.0) -- (3.7,2.0);   
-
-\end{tikzpicture}
-```
-
-:::::::::::::::::::::::::::::::::
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
 ## Add Labels to Graphics
@@ -223,7 +142,7 @@ More advanced options are also available for specifying the position of text ele
 
 The following code demonstrates that regardless of whether you define a text element as a separate command positioned above an object in the invisible coordinate system or specify the text as an argument within the command for another object, the resulting graphic will look identical. Neither method is superior. Rather, they are two possible options. Depending on the graphic to be generated, use the method best suited for inserting text elements.  
 
-![](fig/15a-graphics-with-tikz/illustration_syntaxes_test_elements.svg){alt="Inserting text elements" width="40%"  style="background-color:white; padding:0em; border:1px solid #ddd; border-radius:4px;"}
+![](fig/15a-graphics-with-tikz/illustration_syntaxes_test_elements.svg){alt="Inserting text elements" width="40%"  style="background-color:white; padding:0em; border:1px solid #ddd; border-radius:4px; filter: none !important;"}
 
 ```latex
 \begin{tikzpicture}
@@ -268,7 +187,7 @@ Now, the creation and use of styles will be demonstrated by generating a flowcha
 
 In the code, you will see that objects can be named. This isn't necessary, but it can be helpful if you generate a larger graphic or if the objects are to be connected by lines or arrows, since you can specify that the line should snap to a specific edge of an object.  For example, the code `\draw[->] (q1.south) -- (yes.north);` draws an arrow from the southern center of object `q1`  to the northern center of object `yes`.
 
-![](fig/15a-graphics-with-tikz/umbrella_example.svg){alt="Flowchart" width="40%" style="background-color:white; padding:0em; border:1px solid #ddd; border-radius:4px;"}
+![](fig/15a-graphics-with-tikz/umbrella_example.svg){alt="Flowchart" width="40%" style="background-color:white; padding:0em; border:1px solid #ddd; border-radius:4px; filter: none !important;"}
 
 ```latex
 \begin{tikzpicture}[
@@ -294,11 +213,94 @@ In the code, you will see that objects can be named. This isn't necessary, but i
 
 ::::::::::::::::::::::::::::::::::::: challenge
 
+## Challenge 1: Find the Error and Correct It
+
+What's wrong here? Correct the code to generate the following graph.
+
+```latex
+\begin{tikzpicture}
+  
+% Drawing the horizontal baseline
+  \draw (0,0) -- (5,0)
+  
+% Drawing the chime above the baseline
+  \draw (0,0) .. controls (2.5,4) .. (5,0)
+  
+% Drawing the loop
+  \draw (2.5, 5) circle (2cm)
+  
+% Drawing the vertical line
+  \draw (2.5, 0) -- (2.5,7)
+  
+\end{tikzpicture}
+```
+![](fig/15a-graphics-with-tikz/correct_the_error.svg){alt="Challenge 1: Correct the Error" width="40%"  style="background-color:white; padding:0em; border:1px solid #ddd; border-radius:4px; filter: none !important;"}
+
+:::::::::::::::::::::::: solution
+
+The code above is missing semicolons at the end of each argument. This causes LaTeX to generate an error. The corrected version of the code follows: 
+
+```latex
+\begin{tikzpicture}
+
+% Drawing the horizontal baseline
+  \draw (0,0) -- (5,0);
+  
+% Drawing the chime above the baseline
+  \draw (0,0) .. controls (2.5,4) .. (5,0);
+  
+% Drawing the loop
+  \draw (2.5, 5) circle (2cm);
+  
+% Drawing the vertical line
+  \draw (2.5, 0) -- (2.5,7);
+  
+\end{tikzpicture}
+```
+
+:::::::::::::::::::::::::::::::::
+
+## Challenge 2: A Colorful Graphic in TikZ
+
+Now that you've learned how to use colors and line thicknesses with `TikZ`, try to recreate the following colored graphic. Don't try to match every shade and line thickness exactly; instead, focus on capturing the basic idea.
+
+![](fig/15a-graphics-with-tikz/house_plot.svg){alt="Challenge 1" width="40%" style="background-color:white; padding:0em; border:1px solid #ddd; border-radius:4px;  filter: none !important;"}
+
+
+:::::::::::::::::::::::: solution
+
+```latex
+\begin{tikzpicture}
+
+% Drawing a blue square for the front of the house
+  \filldraw[draw=black, fill=blue!50, thick] (0,0) rectangle (4,3);
+
+% Draw a red triangle on top of it to depict the roof
+  \filldraw[draw=black, fill=red!60!black, thick] (0,3) -- (2,5) -- (4,3) -- cycle;
+
+% Draw a square for the door
+  \filldraw[draw=black, fill=brown!50!white] (0.5,0) rectangle (1.5,1.8);
+
+% Draw a dot for the doorknob
+  \filldraw[black] (1.3,0.9) circle (0.08);
+
+% Draw a yellow square for the window
+  \filldraw[draw=black, fill=yellow!30] (2.8,1.5) rectangle (3.7,2.5);
+
+% Draw a vertical line and a horizontal line for the crossbars of the window
+  \draw[black, thick] (3.25,1.5) -- (3.25,2.5); 
+  \draw[black, thick] (2.8,2.0) -- (3.7,2.0);   
+
+\end{tikzpicture}
+```
+
+:::::::::::::::::::::::::::::::::
+
 ## Challenge 3: Reproduce a simple Flowchart
 
 Try to reproduce the following flowchart in `TikZ`. 
 
-![](fig/15a-graphics-with-tikz/grabacoffee.svg){alt="Challenge3_Flowchart" width="40%" style="background-color:white; padding:0em; border:1px solid #ddd; border-radius:4px;"}
+![](fig/15a-graphics-with-tikz/grabacoffee.svg){alt="Challenge3_Flowchart" width="40%" style="background-color:white; padding:0em; border:1px solid #ddd; border-radius:4px; filter: none !important;"}
 
 :::::::::::::::::::::::: solution
 
