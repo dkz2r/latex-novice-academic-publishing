@@ -1,0 +1,26 @@
+image: registry.git.nrw/ude-fakwiwi/oek/sandpaper-builder:latest
+
+pages:
+  stage: deploy
+  before_script: []
+  script:
+    - |
+      Rscript -e '
+      deps <- renv::dependencies(path = ".", progress = FALSE)
+      pkgs <- unique(deps$Package)
+      pkgs <- setdiff(pkgs, rownames(installed.packages()))
+      if (length(pkgs) > 0) {
+        install.packages(pkgs, repos = c(
+          carpentries = "https://carpentries.r-universe.dev/",
+          CRAN = "https://packagemanager.posit.co/cran/__linux__/jammy/latest"
+        ))
+      }
+      '
+    - Rscript -e 'sandpaper::build_lesson(preview = FALSE)'
+    - mkdir -p public
+    - cp -r site/docs/* public/
+  artifacts:
+    paths:
+      - public
+  rules:
+    - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH
