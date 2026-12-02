@@ -77,12 +77,14 @@ episodes:
 #- 10-cross-references.md
 #- 11-mathematics-and-scientific-units.md
 #- 16-documentation-and-finding-help.md
-- 12-citations-and-references.md
-- 13-context-sensitive-quotation.md
-- 14-structuring-sources.md
-- 15-loading-and-manipulating-data.md
-- 14-journal.md
-- 16-tikz.md
+- 01-citations-and-references.md
+- 02-context-sensitive-quotation.md
+- 03-structuring-sources.md
+- 04-loading-and-manipulating-data.md
+- 05-tikz.md
+- 06-journal.md
+- 07-sty-files.md
+- 08-cls-files.md
 
 # Information for Learners
 learners:
