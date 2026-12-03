@@ -2,6 +2,8 @@
 title: Setup
 ---
 
+## Software Setup
+
 This workshop will be demonstrated using [TeXStudio](https://www.texstudio.org/) to write and
 render LaTeX documents. TeXStudio is a feature-rich, integrated LaTeX writing environment with
 syntax highlighting, an integrated PDF viewer, and inline error checking. It is available for
@@ -9,10 +11,24 @@ Windows, macOS, and Linux.
 
 Because TeXStudio is an *editor*, it needs a separate LaTeX *distribution* to compile documents.
 The distribution provides the compilers and various packages which we will use throughout this
-workshop.
+workshop. We recommend the [TeX Live](https://www.tug.org/texlive/) distribution.
 
-## Link to first day course!
- 
+Our [An Introduction to LaTeX Typesetting][latex-intro] course describes in detail the installation process.
+
+::: caution
+
+The distribution is quite large and can take quite a while to install! Please make sure to do this
+ahead of the workshop!
+
+:::
+
+::: callout
+
+It is not a requirement that you use TeXStudio - if you have an alternative IDE you would prefer,
+that is perfectly fine!
+
+:::
+
 
 ## Verify Installation
 
@@ -41,12 +57,11 @@ compiling it successfully confirms that your installation is complete.
 \usepackage{tgtermes}                    % TeX Gyre Termes font
 \usepackage{wrapfig}                     % text-wrapped figures
 \usepackage[table]{xcolor}               % colour support
-
+\usepackage{tikzpicture}                 % graphic
 \begin{document}
 Hello, \LaTeX!
 \end{document}
 ```
-
 
 ## Backup Option: Overleaf
 

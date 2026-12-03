@@ -68,7 +68,7 @@ As previously mentioned, objects can be defined using coordinates and specificat
 
 Once the basic structure of `TikZ` has been outlined, the following simple example will illustrate how to create a graphic:
 
-![](fig/05-graphics-with-tikz/introductory_example.svg){alt="Introductory Example" width="40%" style="background-color:white; padding:0em; border:1px solid #ddd; border-radius:4px; filter: none !important;"}
+![](fig/04-tikz/introductory_example.svg){alt="Introductory Example" width="40%" style="background-color:white; padding:0em; border:1px solid #ddd; border-radius:4px; filter: none !important;"}
 
 ```latex
 \begin{tikzpicture}
@@ -95,7 +95,7 @@ As you can see in the graphic above, we draw two lines in the invisible coordina
 
 `TikZ` provides predefined properties for colors and line widths, as already mentioned in the previous section.
 
-![](fig/05-graphics-with-tikz/available_colors_tikz.svg){alt='Colors available in TikZ.' style="background-color:white; padding:0em; border:1px solid #ddd; border-radius:4px; filter: none !important;"}
+![](fig/04-tikz/available_colors_tikz.svg){alt='Colors available in TikZ.' style="background-color:white; padding:0em; border:1px solid #ddd; border-radius:4px; filter: none !important;"}
 
 `TikZ` also provides the option to use more transparent shades of predefined colors. For example, `green!40` means the color should be 40% lighter than "pure" green. Additionally, you can mix any two standard colors. To do so, first specify the first color, then the percentage of that color, and finally the second color. For instance, `red!60!blue` would indicate a mixture consisting of 60% red and 40% blue. 
 
@@ -117,7 +117,7 @@ Along with the predefined colors in `TikZ`, customized colors can be defined usi
 \end{tikzpicture}
 ```
 
-![](fig/05-graphics-with-tikz/rgb_hex_colored_dots.svg){alt='Using Costumized Colors in TikZ.' width="50%" style="background-color:white; padding:0em; border:1px solid #ddd; border-radius:4px; filter: none !important;"}
+![](fig/04-tikz/rgb_hex_colored_dots.svg){alt='Using Costumized Colors in TikZ.' width="50%" style="background-color:white; padding:0em; border:1px solid #ddd; border-radius:4px; filter: none !important;"}
 
 For more information about the `xcolor` package and how to define custom colors, see: [Using colors in LaTeX](https://www.overleaf.com/learn/latex/Using_colors_in_LaTeX).
 
@@ -125,7 +125,7 @@ For more information about the `xcolor` package and how to define custom colors,
 
 Similarly to how `TikZ` provides predefined colors, it also offers predefined thicknesses for objects such as lines and curves.
 
-![](fig/05-graphics-with-tikz/thinkness_overview_larger.svg){alt="Thinkness availabilty"}
+![](fig/04-tikz/thinkness_overview_larger.svg){alt="Thinkness availabilty"}
 
 ::::::::::::::::::::::::::::::::::::: challenge
 
@@ -142,7 +142,7 @@ More advanced options are also available for specifying the position of text ele
 
 The following code demonstrates that regardless of whether you define a text element as a separate command positioned above an object in the invisible coordinate system or specify the text as an argument within the command for another object, the resulting graphic will look identical. Neither method is superior. Rather, they are two possible options. Depending on the graphic to be generated, use the method best suited for inserting text elements.  
 
-![](fig/05-graphics-with-tikz/illustration_syntaxes_test_elements.svg){alt="Inserting text elements" width="40%"  style="background-color:white; padding:0em; border:1px solid #ddd; border-radius:4px; filter: none !important;"}
+![](fig/04-tikz/illustration_syntaxes_test_elements.svg){alt="Inserting text elements" width="40%"  style="background-color:white; padding:0em; border:1px solid #ddd; border-radius:4px; filter: none !important;"}
 
 ```latex
 \begin{tikzpicture}
@@ -187,7 +187,7 @@ Now, the creation and use of styles will be demonstrated by generating a flowcha
 
 In the code, you will see that objects can be named. This isn't necessary, but it can be helpful if you generate a larger graphic or if the objects are to be connected by lines or arrows, since you can specify that the line should snap to a specific edge of an object.  For example, the code `\draw[->] (q1.south) -- (yes.north);` draws an arrow from the southern center of object `q1`  to the northern center of object `yes`.
 
-![](fig/05-graphics-with-tikz/umbrella_example.svg){alt="Flowchart" width="40%" style="background-color:white; padding:0em; border:1px solid #ddd; border-radius:4px; filter: none !important;"}
+![](fig/04-tikz/umbrella_example.svg){alt="Flowchart" width="40%" style="background-color:white; padding:0em; border:1px solid #ddd; border-radius:4px; filter: none !important;"}
 
 ```latex
 \begin{tikzpicture}[
@@ -234,7 +234,7 @@ What's wrong here? Correct the code to generate the following graph.
   
 \end{tikzpicture}
 ```
-![](fig/05-graphics-with-tikz/correct_the_error.svg){alt="Challenge 1: Correct the Error" width="40%"  style="background-color:white; padding:0em; border:1px solid #ddd; border-radius:4px; filter: none !important;"}
+![](fig/04-tikz/correct_the_error.svg){alt="Challenge 1: Correct the Error" width="40%"  style="background-color:white; padding:0em; border:1px solid #ddd; border-radius:4px; filter: none !important;"}
 
 :::::::::::::::::::::::: solution
 
@@ -264,7 +264,7 @@ The code above is missing semicolons at the end of each argument. This causes La
 
 Now that you've learned how to use colors and line thicknesses with `TikZ`, try to recreate the following colored graphic. Don't try to match every shade and line thickness exactly; instead, focus on capturing the basic idea.
 
-![](fig/05-graphics-with-tikz/house_plot.svg){alt="Challenge 1" width="40%" style="background-color:white; padding:0em; border:1px solid #ddd; border-radius:4px;  filter: none !important;"}
+![](fig/04-tikz/house_plot.svg){alt="Challenge 1" width="40%" style="background-color:white; padding:0em; border:1px solid #ddd; border-radius:4px;  filter: none !important;"}
 
 
 :::::::::::::::::::::::: solution
@@ -300,7 +300,7 @@ Now that you've learned how to use colors and line thicknesses with `TikZ`, try 
 
 Try to reproduce the following flowchart in `TikZ`. 
 
-![](fig/05-graphics-with-tikz/grabacoffee.svg){alt="Challenge3_Flowchart" width="40%" style="background-color:white; padding:0em; border:1px solid #ddd; border-radius:4px; filter: none !important;"}
+![](fig/04-tikz/grabacoffee.svg){alt="Challenge3_Flowchart" width="40%" style="background-color:white; padding:0em; border:1px solid #ddd; border-radius:4px; filter: none !important;"}
 
 :::::::::::::::::::::::: solution
 

@@ -5,7 +5,7 @@ title: 'Reference'
 ## Glossary
 
 
-### [Citations and References](episodes/12-citations-and-references.md)
+### [Citations and References](episodes/01-citations-and-references.md)
 
 - Use the `biblatex` package for citation and reference management: `\usepackage[<option>]{biblatex}`.
   - Common options include the citation style and sorting method, e.g.: `\usepackage[style=authoryear, sorting=nyt, backend=biber]{biblatex}`
@@ -19,17 +19,20 @@ title: 'Reference'
 - Smart citation commands automatically adapt the citation style: `\autocite{}` and `\smartcite{}`.
 
 
-### [Context Sensitive Quotations](episodes/13-context-sensitive-quotations.md)
+### [Context Sensitive Quotations](episodes/02-context-sensitive-quotation.md)
 
 - New content coming up soon!
 
-### [Structuring Sources](episodes/14-structuring-sources.md)
-
-- Use `\input{<filename>}` or `\include{<filename>}` to insert content from external `.tex` files into your main document. `input` includes your content directly, while `include` start a new page before inserting the content.
-- Use  `\includeonly{<filename>}` in the preamble  to restrict which files are compiled.  
-- The following commands help organize the structure of a document and automatically adjust formatting such as page numbering: `\frontmatter`, `\mainmatter`, `\backmatter`, and `\appendix`.
-
-### [Loading and Manipulating Data](episodes/15-loading-and-manipulation-data.md)
+### [Loading and Manipulating Data](episodes/03-loading-and-manipulating-data.md)
 
 - New content coming up soon!
+
+### [Graphics with TikZ](episodes/04-tikz.md)
+
+- New content coming up soon!
+
+### [Journal Templates](episodes/05-journal.md)
+
+- New content coming up soon!
+
 

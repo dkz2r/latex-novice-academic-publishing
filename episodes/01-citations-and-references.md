@@ -34,7 +34,7 @@ TeXstudio offers several backend options for handling `BibTeX` files. For the pu
 Open TeXstudio and go to **Options** > **Configure TeXstudio**.
 In the configuration dialog, select **Build** from the left-hand panel. Under **Default Bibliography Tool**, open the drop-down menu and select `Biber`.
 
-![](fig/12-citations-and-references/settings_biber.png){alt='TeXstudio settings for BibTeX files.'}
+![](fig/01-citations-and-references/settings_biber.png){alt='TeXstudio settings for BibTeX files.'}
 
 ## Reference Databases (BiBTeX)
 
