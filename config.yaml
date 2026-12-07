@@ -70,6 +70,10 @@ episodes:
 - 03-loading-and-manipulating-data.md
 - 04-tikz.md
 - 05-journal.md
+- glossary.md
+- adv-tables.md
+- spacing.md
+- pipelines.md
 - 06-sty-file.md
 - 07-cls-file.md
 
