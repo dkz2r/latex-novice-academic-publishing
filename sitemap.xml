@@ -1,13 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://dkz2r.github.io/latex-novice-academic-publishing/01-citations-and-references.html</loc>
+  </url>
+  <url>
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/01-introduction.html</loc>
+  </url>
+  <url>
+    <loc>https://dkz2r.github.io/latex-novice-academic-publishing/02-context-sensitive-quotation.html</loc>
   </url>
   <url>
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/02-document-structure.html</loc>
   </url>
   <url>
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/03-error-handling.html</loc>
+  </url>
+  <url>
+    <loc>https://dkz2r.github.io/latex-novice-academic-publishing/03-loading-and-manipulating-data.html</loc>
   </url>
   <url>
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/03-logical-structure.html</loc>
@@ -19,16 +28,28 @@
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/04-logical-structure.html</loc>
   </url>
   <url>
+    <loc>https://dkz2r.github.io/latex-novice-academic-publishing/04-tikz.html</loc>
+  </url>
+  <url>
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/05-document-classes.html</loc>
   </url>
   <url>
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/05-extending-latex.html</loc>
   </url>
   <url>
+    <loc>https://dkz2r.github.io/latex-novice-academic-publishing/05-journal.html</loc>
+  </url>
+  <url>
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/06-extending-latex.html</loc>
   </url>
   <url>
+    <loc>https://dkz2r.github.io/latex-novice-academic-publishing/06-sty-file.html</loc>
+  </url>
+  <url>
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/06-using-graphics.html</loc>
+  </url>
+  <url>
+    <loc>https://dkz2r.github.io/latex-novice-academic-publishing/07-cls-file.html</loc>
   </url>
   <url>
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/07-font-format-and-spacing.html</loc>
@@ -130,10 +151,16 @@
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/LICENSE.html</loc>
   </url>
   <url>
+    <loc>https://dkz2r.github.io/latex-novice-academic-publishing/adv-tables.html</loc>
+  </url>
+  <url>
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/aio.html</loc>
   </url>
   <url>
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/citation.html</loc>
+  </url>
+  <url>
+    <loc>https://dkz2r.github.io/latex-novice-academic-publishing/glossary.html</loc>
   </url>
   <url>
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/images.html</loc>
@@ -142,13 +169,22 @@
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/index.html</loc>
   </url>
   <url>
+    <loc>https://dkz2r.github.io/latex-novice-academic-publishing/instructor/01-citations-and-references.html</loc>
+  </url>
+  <url>
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/instructor/01-introduction.html</loc>
+  </url>
+  <url>
+    <loc>https://dkz2r.github.io/latex-novice-academic-publishing/instructor/02-context-sensitive-quotation.html</loc>
   </url>
   <url>
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/instructor/02-document-structure.html</loc>
   </url>
   <url>
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/instructor/03-error-handling.html</loc>
+  </url>
+  <url>
+    <loc>https://dkz2r.github.io/latex-novice-academic-publishing/instructor/03-loading-and-manipulating-data.html</loc>
   </url>
   <url>
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/instructor/03-logical-structure.html</loc>
@@ -160,16 +196,28 @@
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/instructor/04-logical-structure.html</loc>
   </url>
   <url>
+    <loc>https://dkz2r.github.io/latex-novice-academic-publishing/instructor/04-tikz.html</loc>
+  </url>
+  <url>
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/instructor/05-document-classes.html</loc>
   </url>
   <url>
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/instructor/05-extending-latex.html</loc>
   </url>
   <url>
+    <loc>https://dkz2r.github.io/latex-novice-academic-publishing/instructor/05-journal.html</loc>
+  </url>
+  <url>
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/instructor/06-extending-latex.html</loc>
   </url>
   <url>
+    <loc>https://dkz2r.github.io/latex-novice-academic-publishing/instructor/06-sty-file.html</loc>
+  </url>
+  <url>
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/instructor/06-using-graphics.html</loc>
+  </url>
+  <url>
+    <loc>https://dkz2r.github.io/latex-novice-academic-publishing/instructor/07-cls-file.html</loc>
   </url>
   <url>
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/instructor/07-font-format-and-spacing.html</loc>
@@ -271,10 +319,16 @@
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/instructor/LICENSE.html</loc>
   </url>
   <url>
+    <loc>https://dkz2r.github.io/latex-novice-academic-publishing/instructor/adv-tables.html</loc>
+  </url>
+  <url>
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/instructor/aio.html</loc>
   </url>
   <url>
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/instructor/citation.html</loc>
+  </url>
+  <url>
+    <loc>https://dkz2r.github.io/latex-novice-academic-publishing/instructor/glossary.html</loc>
   </url>
   <url>
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/instructor/images.html</loc>
@@ -298,10 +352,16 @@
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/instructor/notes.html</loc>
   </url>
   <url>
+    <loc>https://dkz2r.github.io/latex-novice-academic-publishing/instructor/pipelines.html</loc>
+  </url>
+  <url>
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/instructor/profiles.html</loc>
   </url>
   <url>
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/instructor/reference.html</loc>
+  </url>
+  <url>
+    <loc>https://dkz2r.github.io/latex-novice-academic-publishing/instructor/spacing.html</loc>
   </url>
   <url>
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/instructor-notes.html</loc>
@@ -319,9 +379,15 @@
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/notes.html</loc>
   </url>
   <url>
+    <loc>https://dkz2r.github.io/latex-novice-academic-publishing/pipelines.html</loc>
+  </url>
+  <url>
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/profiles.html</loc>
   </url>
   <url>
     <loc>https://dkz2r.github.io/latex-novice-academic-publishing/reference.html</loc>
+  </url>
+  <url>
+    <loc>https://dkz2r.github.io/latex-novice-academic-publishing/spacing.html</loc>
   </url>
 </urlset>
