@@ -27,7 +27,7 @@ keywords: 'publishing, academic, latex, writing'
 
 # Life cycle stage of the lesson
 # possible values: pre-alpha, alpha, beta, stable
-life_cycle: 'alpha'
+life_cycle: 'pre-alpha'
 
 # License of the lesson materials (recommended CC-BY 4.0)
 license: 'CC-BY 4.0'
@@ -65,23 +65,17 @@ contact: 'hartman@itc.rwth-aachen.de'
 
 # Order of episodes in your lesson
 episodes:
-- 01-introduction.md
-- 02-document-structure.md
-- 03-error-handling.md
-- 04-logical-structure.md
-- 06-extending-latex.md
-- lists.md
-- 07-font-format-and-spacing.md
-- 08-using-graphics.md
-- 09-tables.md
-- 10-cross-references.md
-- 11-mathematics-and-scientific-units.md
-- 12-citations-and-references.md
-- 13-context-sensitive-quotation.md
-- 14-structuring-sources.md
-- 15-loading-and-manipulating-data.md
-- 15a-templates.md
-- 16-documentation-and-finding-help.md
+- 01-citations-and-references.md
+- 02-context-sensitive-quotation.md
+- 03-loading-and-manipulating-data.md
+- 04-tikz.md
+- 05-journal.md
+- glossary.md
+- adv-tables.md
+- spacing.md
+- pipelines.md
+- 06-sty-file.md
+- 07-cls-file.md
 
 # Information for Learners
 learners:

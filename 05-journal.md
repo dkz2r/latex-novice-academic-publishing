@@ -84,7 +84,7 @@ You have to remove the comment in front of the `graphics` package to use it. Als
 
 :::::::::::::::::::::::: solution
 
-The final main `.tex` file can be downloaded [here](/files/biometrika_paper.tex). Please ensure that you place the file in the template folder so that the links to the associated files work correctly.
+You can download the final main `.tex` [file](/files/biometrika_paper.tex). Please ensure that you place the file in the template folder so that the links to the associated files work correctly.
 
 :::::::::::::::::::::::::::::::::
 

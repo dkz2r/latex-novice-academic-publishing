@@ -2,8 +2,6 @@
 site: sandpaper::sandpaper_site
 ---
 
-This is a new lesson built with [The Carpentries Workbench][workbench]. 
-
-
-[workbench]: https://carpentries.github.io/sandpaper-docs
-
+This workshop provides an introduction to academic publishing with LaTeX.
+To get the most out of this course, a basic understanding of LaTeX is recommended.
+If you are not familiar with the fundamentals, please check out course [An Introduction to LaTeX Typesetting][latex-intro].

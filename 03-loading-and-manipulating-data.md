@@ -89,7 +89,7 @@ the database as an argument and displays the data in a table.
 
 Your document should now look something like this:
 
-![](fig/15-loading-and-manipulating-data/displaying-database.PNG)
+![](fig/03-loading-and-manipulating-data/displaying-database.PNG){alt="Displaying Database"}
 
 We can see the data now, but we have way too much data to show in a single table. Let's filter
 the data to only show the GDP per capita data.
@@ -136,7 +136,7 @@ variable.
 
 Your filtered data should look something like this:
 
-![](fig/15-loading-and-manipulating-data/filtering-database.PNG)
+![](fig/03-loading-and-manipulating-data/filtering-database.PNG){alt="Challenge"}
 
 ## Data Aggregation
 
@@ -231,7 +231,7 @@ We can now display the new database using the `\DTLdisplaydb` command:
 
 Your document should now look something like this:
 
-![](fig/15-loading-and-manipulating-data/new-filtered-database.PNG)
+![](fig/03-loading-and-manipulating-data/new-filtered-database.PNG){alt="Filtered Database"}
 
 ## Plotting Data
 
@@ -269,7 +269,7 @@ tlmgr install pgf
 
 Your document should now look something like this:
 
-![](fig/15-loading-and-manipulating-data/plain-bars.PNG
+![](fig/03-loading-and-manipulating-data/plain-bars.PNG){alt="Document"}
 
 Ok, not very exciting. And that's missing a fair bit of information. We can add some options to
 the command to make it look better:
@@ -289,7 +289,7 @@ the command to make it look better:
 
 It should now look something like this:
 
-![](fig/15-loading-and-manipulating-data/bars-with-annotations.PNG)
+![](fig/03-loading-and-manipulating-data/bars-with-annotations.PNG){alt="Bars with annotations."}
 
 ::::::::::::::::::::::::::::::::::::: challenge
 
@@ -337,9 +337,9 @@ command like this:
 
 How might you display the results in a table? See if you can get the output to look like this:
 
-![](fig/15-loading-and-manipulating-data/challenge-tabular-from-database.PNG)
+![](fig/03-loading-and-manipulating-data/challenge-tabular-from-database.PNG){alt="Challenge"}
 
-Refer back to the [Episode on Tables](/08-tables.md) to review the
+Refer back to the [Episode on Tables in the entry level course](https://dkz2r.github.io/latex-intro/08-tables.html) to review the
 syntax for creating tables in LaTeX.
 
 NOTE: There is an issue with `datatool` and `\bottomrule` in tables - for now, skip the
